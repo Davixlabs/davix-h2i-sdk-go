@@ -15,6 +15,7 @@ const (
 const (
 	AccountAreaStudio    = "studio"
 	AccountAreaDashboard = "dashboard"
+	AccountAreaPlugin    = "plugin"
 )
 
 const (
@@ -3351,7 +3352,7 @@ var EnumValues = map[string]map[string]any{}
 
 func init() {
 	EnumValues["AccountActivityType"] = map[string]any{"ALL": AccountActivityTypeAll, "SIGNIN": AccountActivityTypeSignin, "KEYS": AccountActivityTypeKeys, "PLAN": AccountActivityTypePlan, "PROFILE": AccountActivityTypeProfile, "PRIVACY": AccountActivityTypePrivacy}
-	EnumValues["AccountArea"] = map[string]any{"STUDIO": AccountAreaStudio, "DASHBOARD": AccountAreaDashboard}
+	EnumValues["AccountArea"] = map[string]any{"STUDIO": AccountAreaStudio, "DASHBOARD": AccountAreaDashboard, "PLUGIN": AccountAreaPlugin}
 	EnumValues["AccountKind"] = map[string]any{"MANUAL": AccountKindManual, "ERROR": AccountKindError}
 	EnumValues["AccountPrivacyRequestType"] = map[string]any{"EXPORT": AccountPrivacyRequestTypeExport, "ERASE": AccountPrivacyRequestTypeErase}
 	EnumValues["AiAnswerStyle"] = map[string]any{"CONCISE": AiAnswerStyleConcise, "DETAILED": AiAnswerStyleDetailed}

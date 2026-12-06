@@ -9146,8 +9146,9 @@ func (c *Client) Reports() *ReportsAPI {
 //
 //	message (required): string
 //	tool: string
-//	area: string [studio|dashboard]
+//	area: string [studio|dashboard|plugin]
 //	where: object
+//	env: object
 //	kind: string [manual|error]
 //	request_id: string
 //	error: object
